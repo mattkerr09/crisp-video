@@ -42,7 +42,9 @@ Footage: [public domain, Prelinger Archives](https://archive.org/details/Chevrol
 
 ## Pro
 
-A one-time purchase, not a subscription, for up to 3 computers, with every 1.x update included. It removes the time limit and the mark and adds batch processing. Current price: https://crispvideo.app/pricing/?ref=github
+A one-time purchase, not a subscription, for up to 3 computers, with every 1.x update included. It removes the time limit and the mark and adds batch processing.
+
+New Year sale: $9.99 once until January 31, 2027. Then $29.99. Pricing: https://crispvideo.app/pricing/?ref=github
 
 ## Privacy
 
